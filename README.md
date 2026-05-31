@@ -260,6 +260,15 @@ Through this project, I gained practical experience in:
 - End-to-End ML Project Development
 
 ---
+## Screenshots
+
+### Home Page
+
+![Home Page](docs/home_page.png)
+
+### Prediction Results
+
+![Prediction Results](docs/prediction_result.png)
 
 ## Author
 
